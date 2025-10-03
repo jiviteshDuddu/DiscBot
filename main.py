@@ -22,6 +22,7 @@ async def on_message(message):
     if message.content.startswith('$hi'):
         await message.channel.send('Hi!')
 
-DISCORD_BOT_TOKEN=client.run('MTQyMzczMzQwMzExNDgwMzM2NA.G0vx3b.7db-goIrn_dP5hqqeEpdm5pCpq2JMpiJGRh2k0')
+DISCORD_BOT_TOKEN=client.run('Your Token Here')
 
 os.getenv('DISCORD_BOT_TOKEN')
+
